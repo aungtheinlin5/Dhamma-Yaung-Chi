@@ -1,0 +1,28 @@
+{
+  "name": "AURIX Chart",
+  "short_name": "AURIX",
+  "description": "Gold &amp; Forex scalping terminal",
+  "start_url": "https://www.aurixchart.com/",
+  "scope": "https://www.aurixchart.com/",
+  "display": "standalone",
+  "background_color": "#05060a",
+  "theme_color": "#05060a",
+  "icons": [
+    {
+      "src": "data:[omitted-by-pwabuilder]",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "data:[omitted-by-pwabuilder]",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "data:[omitted-by-pwabuilder]",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
